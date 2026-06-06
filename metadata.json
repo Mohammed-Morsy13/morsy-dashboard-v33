@@ -1,0 +1,6 @@
+{
+  "name": "Araby Brand Creative Hub",
+  "description": "Omni-Channel Creative Management and Real-Time Performance Reporting Platform for Araby Brand Performance Marketing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
